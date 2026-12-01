@@ -1,27 +1,35 @@
-# 📱 Projeto Redes Sociais - Mockup Interativo
+# Smartphone Social Mockup
 
-Um projeto front-end interativo desenvolvido com **HTML5** e **CSS3** focado em técnicas avançadas de posicionamento e design de componentes. O objetivo principal é simular uma interface de smartphone totalmente funcional no centro da tela, onde o usuário interage com botões de redes sociais e o conteúdo do dispositivo se adapta dinamicamente.
+An interactive smartphone mockup that allows users to navigate through different social media pages using clickable icons.
 
----
+## About
 
-## 🛠️ Desafios Técnicos Superados neste Projeto:
+This project simulates a smartphone interface with a central screen and a collection of social media icons. Each icon opens a different page inside the phone screen, creating an interactive browsing experience.
 
-* **Posicionamento Avançado (Iframe e Camadas):** Uso estratégico de propriedades CSS para alinhar perfeitamente uma janela de navegação interna (`iframe`) dentro de uma moldura de celular fixa.
-* **Scroll Interno Organizado:** Configuração de comportamento de rolagem isolado para simular o uso real de um aplicativo de celular.
-* **Efeitos de Hover Dinâmicos:** Criação de transições suaves (`transition`) e efeitos visuais nos botões arredondados das redes sociais ao passar o mouse.
-* **Design Responsivo:** Centralização e adaptação do mockup para que a experiência faça sentido em resoluções variadas.
+## Features
 
----
-## Veja meu projeto funcionando:  (https://gladston-dev-01.github.io/interactive-mobile-mockup/)
+- Interactive smartphone mockup
+- Navigation between social media pages
+- Embedded page display using iframe
+- Smooth screen transitions
+- Hover effects on social media icons
 
+## Technologies
 
-## 🚀 Como essa técnica se aplica no mercado?
+- HTML5
+- CSS3
+- JavaScript
 
-A habilidade de criar mockups interativos e trabalhar com elementos sobrepostos é altamente valorizada no desenvolvimento de:
-1. **Portfólios Digitais** criativos e dinâmicos.
-2. **Dashboards** e sistemas web com telas internas simuladas.
-3. **Apresentações de Protótipos** para clientes antes do desenvolvimento final do app.
+## Project Preview
 
----
+Access the live project:
 
-📬 **Contato Profissional:** [Chamar no WhatsApp](https://wa.me/5531987134012)
+[Smartphone Social Mockup](https://gladston-dev-01.github.io/interactive-mobile-mockup/)
+
+## Purpose
+
+This project was developed to practice front-end development, exploring layout positioning, embedded content, CSS transitions, hover effects, and JavaScript interactions.
+
+## Author
+
+[Gladston](https://github.com/Gladston-dev-01)
