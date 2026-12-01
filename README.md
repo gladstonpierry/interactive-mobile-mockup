@@ -2,6 +2,10 @@
 
 An interactive smartphone mockup that allows users to navigate through different social media pages using clickable icons.
 
+## Preview
+
+![Interactive Mobile Mockup Preview](preview.png)
+
 ## About
 
 This project simulates a smartphone interface with a central screen and a collection of social media icons. Each icon opens a different page inside the phone screen, creating an interactive browsing experience.
