@@ -28,7 +28,7 @@ This project simulates a smartphone interface with a central screen and a collec
 
 Access the live project:
 
-[Smartphone Social Mockup](https://gladston-dev-01.github.io/interactive-mobile-mockup/)
+[Smartphone Social Mockup](https://gladstonpierry.github.io/interactive-mobile-mockup/)
 
 ## Purpose
 
@@ -36,4 +36,4 @@ This project was developed to practice front-end development, exploring layout p
 
 ## Author
 
-[Gladston](https://github.com/Gladston-dev-01)
+[Gladston](https://github.com/gladstonpierry)
